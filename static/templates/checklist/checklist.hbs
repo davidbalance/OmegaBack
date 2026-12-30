@@ -30,6 +30,18 @@
     text-align: center;
   }
 
+  table.checklist {
+    border-collapse: separate;
+    border-spacing: 1rem;
+  }
+
+  table.checklist td,
+  table.checklist th {
+    border: 0.5px solid #444444a4;
+    height: 8px;
+    padding: 0!important;
+  }
+
   .item-section {
     font-weight: bold;
   }
@@ -98,21 +110,21 @@
 
     <br />
 
-    <table>
+    <table class="checklist">
       <tbody>
         {{#each checklist}}
         <tr>
-          <td style="padding-bottom: 1rem; border:none; width: 15px;">
+          <td style="border:none; width: 15px;">
             <input type="checkbox" {{#if this.isChecked}}checked{{/if}} />
           </td>
-          <td style="padding-bottom: 1rem; border:none; text-align: left;">
+          <td style="border-color: #161616; text-align: left; background-color: {{{this.hexColor}}};">
             {{this.name}}
           </td>
-          <td style="padding-bottom: 1rem; border:none; text-align: left;">
+          <td style="border:none; text-align: left; width: 16rem">
             Resp:________________________
           </td>
-          <td style="padding-bottom: 1rem; border:none; text-align: left;">
-            Observación:_____________________________________________
+          <td style="border:none; text-align: left; width: 28rem">
+            Observación:_______________________________________
           </td>
         </tr>
         {{/each}}
