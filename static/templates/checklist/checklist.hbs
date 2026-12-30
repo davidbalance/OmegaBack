@@ -39,7 +39,7 @@
   table.checklist th {
     border: 0.5px solid #444444a4;
     height: 8px;
-    padding: 0!important;
+    padding: 0 !important;
   }
 
   .item-section {
@@ -58,21 +58,24 @@
 <body style="height: 90%; display: flex; flex-direction: column;">
 
   <div style="flex:1; display: flex; flex-direction: column; gap:2rem">
-    <h1 style="text-align: center; font-weight: bold; font-size: 16px;">CHECKLIST DE EXAMENES</h1>
+    <div style="display: flex; flex-direction: column;">
+      <img style="width: 125px; margin-left: auto; margin-right: auto;" src="{{logoBase64}}" />
+      <h1 style="text-align: center; font-weight: bold; font-size: 16px;">CHECKLIST DE EXAMENES</h1>
+    </div>
 
     <table>
       <tbody>
         <tr>
           <td class="item-section">FECHA DE INGRESO</td>
-          <td></td>
+          <td>{{checkInDate}}</td>
           <td class="item-section">HORA DE INGRESO</td>
-          <td></td>
+          <td>{{checkInTime}}</td>
         </tr>
         <tr>
           <td class="item-section">FECHA DE ATENCIÓN</td>
-          <td></td>
+          <td>{{serviceDate}}</td>
           <td class="item-section">HORA DE SALIDA</td>
-          <td></td>
+          <td>{{checkOutTime}}</td>
         </tr>
       </tbody>
     </table>
@@ -87,23 +90,23 @@
           <td class="item-section no-border-bottom" colspan="2">EMPRESA</td>
         </tr>
         <tr>
-          <td class="no-border-top" colspan="2" rowspan="2"></td>
-          <td class="no-border-top" colspan="2"></td>
-          <td class="no-border-top" colspan="2" rowspan="2"></td>
+          <td class="no-border-top" colspan="2" rowspan="2">{{jobPosition}}</td>
+          <td class="no-border-top" colspan="2">{{patientFullName}}</td>
+          <td class="no-border-top" colspan="2" rowspan="2">{{companyName}}</td>
         </tr>
         <tr>
           <td class="item-section no-border-bottom" colspan="2">CEDULA</td>
         </tr>
         <tr>
           <td class="item-section no-border-bottom" colspan="2">TIPO</td>
-          <td class="no-border-top" colspan="2"></td>
+          <td class="no-border-top" colspan="2">{{patientDni}}</td>
           <td class="item-section no-border-bottom" colspan="2">RUC</td>
         </tr>
         <tr>
-          <td class="no-border-top" colspan="2" rowspan="2"></td>
+          <td class="no-border-top" colspan="2" rowspan="2">{{orderProcess}}</td>
           <td class="item-section" rowspan="2">EDAD</td>
-          <td rowspan="2"></td>
-          <td class="no-border-top" colspan="2" rowspan="2"></td>
+          <td rowspan="2">{{patientAge}}</td>
+          <td class="no-border-top" colspan="2" rowspan="2">{{companyRuc}}</td>
         </tr>
       </tbody>
     </table>
